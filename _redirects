@@ -1,0 +1,5 @@
+# 转发所有 /username/repo/raw/... 到 GitHub Raw
+/:user/:repo/raw/*  https://raw.githubusercontent.com/:user/:repo/:splat  200
+
+# 其他路径直接转发到 github.com（用于正常网页）
+/*  https://github.com/:splat  200
